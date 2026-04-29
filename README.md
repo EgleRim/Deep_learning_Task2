@@ -134,7 +134,7 @@ Key training steps:
 - load `train.jsonl` and `test.jsonl`,
 - tokenize with a maximum length of 128 tokens,
 - configure LoRA adapters targeting attention projection layers,
-- train for multiple epochs with early stopping based on F1-macro,
+- train for multiple epochs,
 - compare before/after training performance,
 - save the fine-tuned model and tokenizer to `xlmr_lora_lithuanian_final/`.
 
